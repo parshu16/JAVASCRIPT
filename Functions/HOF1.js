@@ -31,3 +31,4 @@ console.log(calculator(20,30,div));
 
 //Note:Function which is passed as an arguement to hof is called as callback function
 //hof->calculator,,,,calback->add,sub,mul,div
+
