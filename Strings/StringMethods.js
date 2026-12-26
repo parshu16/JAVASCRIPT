@@ -42,3 +42,40 @@ console.log(icecream.substring(-13,3))//Cho
 let proposal="I Love you I Love you too";
 console.log(proposal.replace("Love","Hate"))
 console.log(proposal.replaceAll("Love","Hate"))
+
+//8.includes(searchString,startIndex):
+
+//Checks weather the given String is present in the Original String or not
+//if present return true else return false
+//-ve index are convreted to zero
+
+let subject="Core Java";
+console.log(subject.includes("r"))//true
+console.log(subject.includes("z"))//true
+console.log(subject.includes("re",2))//true
+console.log(subject.includes("re",3))//false
+console.log(subject.includes("ava",-100))//true
+
+
+//9.indexOf(searchString,startIndex):
+
+//returns the index of the first Occurrence of a String
+//if present it returns index else return -1.
+// -ve index are converted to zero
+
+let trainer="Pavan Sir";
+console.log(trainer.indexOf("a"))//1
+console.log(trainer.indexOf("a",0))//1
+console.log(trainer.indexOf("a",3))//3
+console.log(trainer.indexOf("a",2))//3
+console.log(trainer.indexOf("t"))//-1
+console.log(trainer.indexOf("a",4))//-1
+console.log(trainer.indexOf("a",-100))//1
+
+
+//10.split(separator):
+
+//divides the string based on the separator and returns output in the form of array
+
+let str="Hi! there Welcome to Qspiders ";
+console.log(str.split(" "))//['Hi!','there','welcome','to','Qspiders','']
