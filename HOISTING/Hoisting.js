@@ -4,8 +4,12 @@
 //is a process of moving the declarationd of variables and functions are moved to the top of their scope
 
 //Variables:
-console.log("start")
-var a=10;
-let b=20;
-const c=30;
-console.log("end")
+console.log("Start");
+
+var x = 10;
+let y = 20;
+const z = 30;
+
+debugger;
+
+console.log("End");
