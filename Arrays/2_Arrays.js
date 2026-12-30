@@ -101,6 +101,53 @@ console.log(distraction.indexOf("Late", 3));      // -1
 console.log(distraction.indexOf("Late", -4));     // 2
 console.log(distraction.indexOf("Late", -2));     // -1
 
+//12.slice(startIndex,endIndex):
+
+//extract a portion id an array and returns a new array
+//startIndex is include whereas endIndex is excluded
+//supports negative indexing
+//if startIndex is greater than endIndex it returns empty array
+//doesn't modify original array
+
+let chocolates=["melody","Cadbury","5star","Silk"]
+console.log(chocolates.slice(1,1))//[]
+console.log(chocolates.slice(1,4))// ['Cadbury', '5star', 'Silk']
+console.log(chocolates.slice(2,3))//['5star']
+console.log(chocolates.slice(-4,3))//['melody', 'Cadbury', '5star']
+console.log(chocolates.slice(4,0))//[]
+console.log(chocolates)// ['melody', 'Cadbury', '5star', 'Silk']
+
+
+//13.splice(startIndex,deleteCount,elementsToBeadded):
+
+//used to modify the elements of an array
+//which means this method helps to add,update,delete the elements of an array
+//supports negative indexing
+//splice method returns array of deleted elements
+//modifies original array
+let newYear=["gym","wakeup"]
+console.log(newYear)//['gym', 'wakeup']
+
+//@Add
+newYear.splice(1,0,"EatHelthy","StopDrinking")
+console.log(newYear)//['gym', 'EatHelthy', 'StopDrinking', 'wakeup']
+
+//@Update:
+newYear.splice(3,1,"WakeupLate")
+console.log(newYear)//['gym', 'EatHelthy', 'StopDrinking', 'WakeupLate']
+
+//@Delete:
+newYear.splice(1,2)
+console.log(newYear)//['gym', 'WakeupLate']
+
+//@NegativeIndexing:
+newYear.splice(-2,1,"LearnNewSkill","EarnMoney")
+console.log(newYear)//['LearnNewSkill', 'EarnMoney', 'WakeupLate']
+
+
+
+
+
 
 
 
