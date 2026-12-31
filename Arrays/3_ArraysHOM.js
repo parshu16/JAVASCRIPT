@@ -4,7 +4,7 @@
 // they simplying the concept of looping.
 // widely used in modern javascript and react applications.
 
-//11)forEach(fn(element,index,array))
+//1)forEach(fn(element,index,array))
 
 // itterates upon the array elements and perform a specific operartion.
 // it cannot return values if returned give undefined.
@@ -23,7 +23,7 @@ let forEachOutput = trainers.forEach((hero) => {
 })
 console.log(forEachOutput)
 
-//12)map(fn(element,index,array))
+//2)map(fn(element,index,array))
 
 // itterates upon the array elements and perform a specific operartion.
 // it returns an array of transformed elements
